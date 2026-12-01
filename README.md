@@ -1,3 +1,17 @@
+### Feedback en aanpassingen
+
+Tijdens mijn voortgangsgesprek kreeg ik als feedback dat ik mijn code eenvoudiger moest maken, minder onnodige divs moest gebruiken en meer moest vertellen over de practicums in mijn README.
+
+Daarom heb ik mijn HTML en CSS aangepast:
+
+- **Semantische HTML:** ik heb onnodige divs verwijderd en gebruik elementen zoals `<header>`, `<nav>`, `<section>` en `<ul>`.
+- **Grid 101:** ik gebruik CSS Grid voor mijn header, navigatie, characters en afbeeldingen.
+- **Media Queries 101:** ik heb mijn website responsive gemaakt voor verschillende schermgroottes.
+- **CSS:** ik heb mijn navigatie vereenvoudigd en gebruik nu `:hover` in plaats van een ingewikkelde slider.
+- **Vormgeving:** ik gebruik CSS-variabelen voor mijn kleuren en let op contrast en witruimte.
+
+**Wat ik nog wil verbeteren:** de links naar My Melody en Cinnamoroll werkend maken en mijn code verder controleren op onnodige CSS.
+
 ### lesdag 9:
 
 ### Voortgangsgesprek – Feedback en verbeterpunten
