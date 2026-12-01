@@ -3,44 +3,103 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="jouw naam" />
-    <meta name="color-scheme" content="dark light" />
-
-    <title>Digital garden van Kenza</title>
-    <link rel="stylesheet" href="./css/normal.css" />
-
-    <!-- Voeg jouw eigen domein toe in data-page -->
-    <script
-      data-page="https://example.com"
-      src="./scripts/main.js"
-      defer
-    ></script>
+    <title>My Sanrio Digital Garden</title>
+    <link rel="stylesheet" href="css/schets.css" />
   </head>
+
   <body>
-    <header>
-      <h1>Digital garden van ...</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/account/repo">Learning Log</a></li>
-        </ul>
-      </nav>
+    <header id="home" class="window">
+      <p class="window-bar">☆ ♡ <span>□ □ ×</span></p>
+
+      <h1>My Sanrio<br />Digital Garden ♡</h1>
+      <img src="sanrio-images/hello-kitty.png" alt="Hello Kitty" />
     </header>
 
+    <nav class="slider-nav">
+      <a href="#home">Home</a>
+      <a href="#characters">Characters</a>
+      <a href="#inspiratie">Inspiratie</a>
+      <a href="#about">About</a>
+    </nav>
+
     <main>
-      <article>
-        <h2>Een titel</h2>
+      <section id="characters">
+        <h2>Characters ♡</h2>
 
-        <p>Alinea...</p>
-      </article>
+        <ul class="character-grid">
+          <li class="window">
+            <p class="window-bar">♡ <span>□ ×</span></p>
+            <a href="#melody">
+              <img src="sanrio-images/mymelody.png" alt="My Melody" />
+              <p>My Melody</p>
+              <span aria-hidden="true">›</span>
+            </a>
+          </li>
 
-      <article>
-        <h2>Nog een titel</h2>
+          <li class="window">
+            <p class="window-bar">♡ <span>□ ×</span></p>
+            <a href="#kuromi">
+              <img src="sanrio-images/kuromi.png" alt="Kuromi" />
+              <p>Kuromi</p>
+              <span aria-hidden="true">›</span>
+            </a>
+          </li>
 
-        <p>Nog een alinea...</p>
-      </article>
+          <li class="window">
+            <p class="window-bar">♡ <span>□ ×</span></p>
+            <a href="#cinnamoroll">
+              <img src="sanrio-images/cinnamoroll.png" alt="Cinnamoroll" />
+              <p>Cinnamoroll</p>
+              <span aria-hidden="true">›</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Kuromi -->
+      <section id="kuromi" class="window">
+        <h2 class="window-bar">Kuromi ♡</h2>
+
+        <div class="kuromi-content">
+          <img src="sanrio-images/kuromi.png" alt="Kuromi" />
+
+          <section>
+            <h3>Over Kuromi</h3>
+            <p>Kuromi heeft een stoere maar ook schattige uitstraling.</p>
+
+            <ul>
+              <li>♡ Stoer</li>
+              <li>♡ Eigenwijs</li>
+              <li>♡ Schattig</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section id="inspiratie">
+        <h2>Inspiratie ♡</h2>
+
+        <ul class="collage">
+          <li><img src="sanrio-images/bloemen.png" alt="Roze bloemen" /></li>
+          <li><img src="sanrio-images/y2k.png" alt="Y2K inspiratie" /></li>
+          <li><img src="sanrio-images/strikje.png" alt="Roze strikje" /></li>
+        </ul>
+      </section>
+
+      <!-- About me -->
+      <section id="about" class="window">
+        <h2 class="window-bar">About me ♡</h2>
+
+        <div class="about-content">
+          <img src="sanrio-images/vroeger.jpg" alt="Foto van vroeger" />
+
+          <p>
+            Ik hou al van Hello Kitty sinds ik klein was. Daarom wilde ik mijn
+            Digital Garden over Sanrio maken. De roze kleuren en schattige
+            characters passen bij mijn stijl.
+          </p>
+        </div>
+      </section>
     </main>
-
-    <footer></footer>
   </body>
 </html>
