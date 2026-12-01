@@ -1,3 +1,13 @@
+### lesdag 9:
+
+### Voortgangsgesprek – Feedback en verbeterpunten
+
+Tijdens mijn voortgangsgesprek kreeg ik te horen dat mijn README netjes en overzichtelijk is. Wel kan ik duidelijker beschrijven wat ik tijdens de lessen en practicums heb geleerd en hoe ik dit heb toegepast in mijn Digital Garden.
+
+Ik heb bijvoorbeeld CSS Grid gebruikt om mijn character-kaartjes in te delen, media queries om mijn website responsive te maken en CSS-variabelen voor mijn kleuren. Ook heb ik gewerkt met gradients en ontwerpprincipes zoals contrast, witruimte en hiërarchie. Dit wil ik voortaan beter uitleggen in mijn README, zodat duidelijk wordt hoe ik de lesstof in mijn website gebruik.
+
+Daarnaast kreeg ik als feedback dat ik mijn code eenvoudiger moet houden en meer moet werken met de technieken die we tijdens de lessen hebben geleerd. Ik heb soms ingewikkeldere CSS gebruikt dan nodig is. Ook moet ik minder onnodige `div` elementen gebruiken en vaker HTML-elementen zoals `header`, `nav`, `main`, `section` en `article`.
+
 ### lesdag 8:
 
 Tijdens deze les heb ik geleerd over verschillende ontwerpprincipes, zoals contrast, witruimte, hiërarchie en de Gestaltprincipes. Ik heb geleerd hoe je hiermee een website overzichtelijker en gebruiksvriendelijker kunt maken.
@@ -142,8 +152,6 @@ Welke webby elementen wil ik gebruiken?
 Ik wil vooral inspiratie halen uit Meloland. Bijvoorbeeld door personages te laten bewegen als je er met je muis overheen gaat of door extra informatie te tonen wanneer je erop klikt. Wel wil ik mijn website duidelijk en overzichtelijk houden.
 
 Ik wil zelf teksten schrijven over mijn favoriete Sanrio-personages en waarom ik al zo lang fan ben. Voor afbeeldingen wil ik bestaande Sanrio-afbeeldingen als inspiratie gebruiken. Ik wil een persoonlijke en nostalgische website maken waar bezoekers zelf dingen kunnen ontdekken. Tijdens dit project wil ik leren hoe ik met HTML, CSS en eventueel JavaScript een interactieve website kan bouwen.
-
-### sprint1
 
 ### lesdag 3:
 
