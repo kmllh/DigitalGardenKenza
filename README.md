@@ -1,3 +1,20 @@
+### lesdag 10
+
+**Wat zijn HTML landmark role elements?**  
+Dit zijn elementen zoals `<header>`, `<nav>`, `<main>` en `<footer>`. Ze zorgen ervoor dat een website een duidelijke structuur heeft. Ik gebruik deze elementen ook in mijn eigen Digital Garden, zodat mijn website overzichtelijker en toegankelijker is.
+
+**Wat zijn heading-elementen en hoe horen ze genest te worden?**  
+Heading-elementen zijn kopjes van `<h1>` tot `<h6>`. Ik heb geleerd dat je deze in een logische volgorde moet gebruiken. Op mijn eigen website gebruik ik bijvoorbeeld `<h1>` voor de hoofdtitel, `<h2>` voor de verschillende onderdelen en `<h3>` voor een kleiner onderwerp binnen een sectie.
+
+**Hoe ga ik met cookies om?**  
+Meestal klik ik wel gelijk op accepteren omdat ik er nooit bij heb stilgestaan wat het nou eigelijk inhoud. Ik heb nu meer besef van wat er gebeurd maar denk dat ik alsnog op accepteren zou klikken omdat ik het niet zo erg vind. Wel ga ik letten op hoe ik dit in mijn eige website het beste kan aanpakken.
+
+<p>
+  <img src="readme-images/cookies.jpeg" width="350">
+</p>
+
+### sprint 1
+
 ### Feedback en aanpassingen
 
 Tijdens mijn voortgangsgesprek kreeg ik als feedback dat ik mijn code eenvoudiger moest maken, minder onnodige divs moest gebruiken en meer moest vertellen over de practicums in mijn README.
