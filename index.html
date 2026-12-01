@@ -101,16 +101,38 @@
         </div>
       </section>
     </main>
+
     <form action="https://api.web3forms.com/submit" method="POST">
       <input
         type="hidden"
         name="access_key"
         value="330f6a52-0a85-407c-a299-e830d2ae0b4e"
       />
-      <input type="text" name="name" required />
-      <input type="email" name="email" required />
-      <textarea name="message" required></textarea>
-      <button type="submit">Submit Form</button>
+
+      <fieldset>
+        <legend>Jouw berichtje ♡</legend>
+
+        <label for="naam">Naam</label>
+        <input type="text" id="naam" name="name" required />
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="bericht">Berichtje</label>
+        <textarea id="bericht" name="message" required></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Even checken ♡</legend>
+
+        <label>
+          <input type="checkbox" name="privacy" required />
+          Ik begrijp dat mijn gegevens worden gebruikt om op mijn bericht te
+          reageren.
+        </label>
+      </fieldset>
+
+      <button type="submit">Versturen ♡</button>
     </form>
   </body>
 </html>

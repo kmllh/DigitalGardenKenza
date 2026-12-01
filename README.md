@@ -1,3 +1,18 @@
+### Practicum formulieren
+
+Tijdens dit practicum heb ik geleerd hoe ik een formulier vormgeef met CSS en verschillende states gebruik.
+
+Ik heb dit toegepast op het contactformulier van mijn Sanrio-website. Met `required` maak ik velden verplicht en met `:valid` en `:focus` geef ik feedback tijdens het invullen.
+
+Ook heb ik CSS-variabelen gebruikt om de kleuren aan te passen aan mijn roze thema.
+
+Ik heb hiervoor gekozen zodat mijn formulier overzichtelijker, gebruiksvriendelijker en passend bij mijn website is.
+
+<p>
+  <img src="readme-images/formulier1.jpeg" width="350">
+  <img src="readme-images/formulier2.jpeg" width="350">
+</p>
+
 ### lesdag 10
 
 **Wat zijn HTML landmark role elements?**  

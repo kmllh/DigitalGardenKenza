@@ -1,16 +1,19 @@
-:root {
-  --roze: #f5a0c4;
-  --lichtroze: #fff0f6;
-  --donkerroze: #c65b87;
-  --tekst: #65394c;
-}
-
 * {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  font-family: Verdana, sans-serif;
+  --roze: #f5a0c4;
+  --lichtroze: #fff0f6;
+  --donkerroze: #c65b87;
+  --tekst: #65394c;
+
+  --bg-invalid: #fff0f6;
+  --bg-valid: #ffe1ef;
+  --highlight-valid: #c65b87;
+  --highlight-invalid: deeppink;
 }
 
 body {
@@ -18,7 +21,6 @@ body {
   padding: 15px;
   background: var(--lichtroze);
   color: var(--tekst);
-  font-family: Arial, sans-serif;
 }
 
 h2 {
@@ -251,4 +253,71 @@ section {
   .slider-highlight {
     transition: none;
   }
+}
+
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 2em;
+  caret-color: deeppink;
+}
+
+input,
+textarea {
+  font: inherit;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: rgb(253, 252, 252);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid deeppink;
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid rgb(234, 128, 185);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
 }
