@@ -1,3 +1,65 @@
+### Practicum Position + Dialogs
+
+In dit practicum heb ik geleerd dat CSS `position` verschillende mogelijkheden heeft: `static`, `relative`, `absolute`, `fixed` en `sticky`. Hiermee kun je bepalen waar elementen op je website staan.
+
+Ook heb ik kennisgemaakt met het HTML-element `<dialog>`, waarmee je pop-upvensters kunt maken. Er is een verschil tussen modal en modeless: bij modal moet je eerst het venster sluiten voordat je verder kunt met de pagina.
+
+Ik heb de oefeningen door tijdgebrek niet uitgevoerd, maar ik begrijp nu beter waarvoor deze technieken bedoeld zijn. Ook heb ik geleerd dat je voor de gewone indeling van een website beter Grid of Flexbox kunt gebruiken.
+
+#### Voortgangsgesprek
+
+Tijdens mijn voortgangsgesprek hebben we besproken hoe ik mijn Digital Garden persoonlijker kan maken. Ik kreeg als feedback om meer elementen uit mijn eerste schets terug te laten komen. Ook hebben we gekeken hoe ik met **Image Trace in Illustrator** afbeeldingen kan omzetten naar illustraties die beter bij mijn stijl passen.
+
+Ik wil nu meer van mijn eigen schetsen verwerken in mijn website, zodat het ontwerp persoonlijker wordt en beter aansluit bij mijn oorspronkelijke idee.
+
+<p>
+  <img src="readme-images/mobilephoneschets1.jpeg" width="180">
+  <img src="readme-images/mobilephoneschets2.jpeg" width="180">
+</p>
+
+### lesdag 12
+
+Ik heb mijn website gecontroleerd met de W3C Nu HTML Checker. Uit de controle kwamen geen errors of warnings.
+
+Ik heb geleerd dat HTML-validatie belangrijk is om te controleren of je code correct is geschreven. Wat mij opviel, is dat mijn website meteen door de controle kwam en ik dus niets hoefde aan te passen.
+
+<p>
+  <img src="readme-images/check.png" width="400">
+</p>
+
+### Practicum Responsive grid + Grid-areas
+
+Ik heb geleerd dat je met `grid-template-areas` makkelijk kunt bepalen waar onderdelen op een pagina komen te staan. Ook begrijp ik nu beter hoe `grid-template-columns` en `grid-template-rows` werken.
+
+Door media queries te gebruiken, kan ik de indeling aanpassen aan verschillende schermgroottes. Wat ik vooral heb geleerd, is dat je niet steeds je HTML hoeft te veranderen om een andere layout te krijgen. Je kunt dit gewoon met CSS doen.
+
+<p>
+  <img src="readme-images/Practicum Responsive grid + Grid-areas1.png" width="400">
+  <img src="readme-images/Practicum Responsive grid + Grid-areas2.png" width="400">
+</p>
+
+### lesdag 11
+
+1. Wat is een wireflow en wat heb je eraan?
+
+Een wireflow is een combinatie van een wireframe en een flowchart. Je laat zien hoe verschillende schermen eruitzien en hoe een gebruiker van het ene scherm naar het andere gaat. Hierdoor kun je vooraf bedenken hoe iemand door je website navigeert en of alles logisch werkt.
+
+2. Wat zijn dark UX patterns? Geef drie voorbeelden.
+
+Dark UX patterns zijn ontwerpkeuzes die gebruikers proberen te misleiden of te sturen naar iets wat ze eigenlijk niet willen.
+
+Verborgen kosten: extra kosten worden pas aan het einde van een bestelling getoond.
+
+Moeilijk opzeggen: een abonnement afsluiten is makkelijk, maar opzeggen is ingewikkeld.
+
+Misleidende knoppen: de knop om akkoord te gaan valt veel meer op dan de knop om te weigeren.
+
+Ik heb geleerd dat je bij het ontwerpen niet alleen moet nadenken over hoe iets eruitziet, maar ook of het eerlijk en duidelijk is voor de gebruiker.
+
+<p>
+  <img src="readme-images/spiekbriefje.png" width="350">
+</p>
+
 ### Practicum formulieren
 
 Tijdens dit practicum heb ik geleerd hoe ik een formulier vormgeef met CSS en verschillende states gebruik.
@@ -28,7 +90,7 @@ Meestal klik ik wel gelijk op accepteren omdat ik er nooit bij heb stilgestaan w
   <img src="readme-images/cookies.jpeg" width="350">
 </p>
 
-### sprint 1
+## sprint 1
 
 ### Feedback en aanpassingen
 
@@ -103,6 +165,7 @@ Ik heb feedback gekregen op mijn mobile-first schets en de eerste HTML-opzet van
   <img src="readme-images/schetshtmlcode.png" width="300">
   <img src="readme-images/schetshtmlresultaat.png" width="300">
 </p>
+
 ### lesdag 5(voortgang):
 
 1. Waar werkt Visual Research naartoe?
